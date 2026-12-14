@@ -6,7 +6,7 @@
   --surface: #F2EBDE;
   --ink: #24201A;
   --ink-soft: #554E42;
-  --ink-mute: #968B75;
+  --ink-mute: #645C4E;
   --copper: #B8733D;
   --copper-hover: #A05F2E;
   --rule: #CFC4AE;
@@ -47,7 +47,7 @@ button, input { font: inherit; color: inherit; }
 button { cursor: pointer; background: none; border: none; }
 ul { list-style: none; }
 
-::selection { background: var(--copper); color: var(--cream); }
+::selection { background: var(--copper); color: var(--coal-deep); }
 
 :focus-visible {
   outline: 2px solid var(--copper);
@@ -70,13 +70,6 @@ ul { list-style: none; }
   padding-right: var(--pad);
 }
 
-.kicker {
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.24em;
-  color: var(--copper);
-  margin-bottom: 1rem;
-}
 
 .lede {
   font-size: 1.02rem;
@@ -158,13 +151,13 @@ ul { list-style: none; }
 .primary-nav a:hover::after { width: 100%; }
 
 .primary-nav a.nav-cta {
-  background: var(--copper);
+  background: #82512B;
   color: var(--cream);
   padding: 0.55rem 1.4rem;
 }
 
 .primary-nav a.nav-cta::after { display: none; }
-.primary-nav a.nav-cta:hover { background: var(--copper-hover); }
+.primary-nav a.nav-cta:hover { background: #704320; }
 
 .menu-btn {
   display: none;
@@ -312,11 +305,11 @@ ul { list-style: none; }
 }
 
 .btn-solid {
-  background: var(--copper);
+  background: #82512B;
   color: var(--cream);
 }
 
-.btn-solid:hover { background: var(--copper-hover); }
+.btn-solid:hover { background: #704320; }
 
 .btn-ghost {
   border: 1px solid rgba(228, 217, 196, 0.4);
@@ -338,7 +331,6 @@ ul { list-style: none; }
 .section-coal { background: var(--coal-deep); border-top: 1px solid var(--rule-dark); border-bottom: 1px solid var(--rule-dark); }
 .section-cream { background: var(--cream); }
 
-.section-cream .kicker { color: #8F5F2E; }
 .section-cream h2 { color: var(--ink) !important; }
 .section-cream .lede { color: var(--ink-soft); }
 .section-cream .quote-attr { color: var(--ink-mute); }
@@ -373,7 +365,7 @@ ul { list-style: none; }
   white-space: nowrap;
 }
 
-.text-link:hover { color: var(--copper-hover); border-color: var(--copper-hover); }
+.text-link:hover { color: #B4743F; border-color: #B4743F; }
 
 /* ── Scents ── */
 
@@ -431,7 +423,7 @@ ul { list-style: none; }
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.16em;
-  color: var(--copper);
+  color: #BC7841;
   margin-bottom: 0.3rem;
 }
 
@@ -469,7 +461,6 @@ ul { list-style: none; }
 
 @media (max-width: 860px) { .maison-grid { grid-template-columns: 1fr; } }
 
-.section-coal .kicker { color: var(--copper); }
 
 .maison-copy h2 {
   font-family: var(--serif);
@@ -544,7 +535,6 @@ ul { list-style: none; }
   padding-bottom: clamp(4rem, 8vw, 7rem);
 }
 
-.band-copy .kicker { color: #D99A5E; }
 
 .band-copy h2 {
   font-family: var(--serif);
@@ -656,7 +646,6 @@ ul { list-style: none; }
   text-align: center;
 }
 
-.section-coal .kicker { color: var(--copper); }
 
 .cta-panel h2 {
   font-family: var(--serif);
@@ -748,7 +737,7 @@ ul { list-style: none; }
 
 .footer-copy {
   font-size: 0.75rem;
-  color: #5E5848;
+  color: #857D6A;
 }
 
 .gh-link {
@@ -821,7 +810,7 @@ ul { list-style: none; }
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.16em;
-  color: var(--copper);
+  color: #BC7841;
   margin-bottom: 0.3rem;
 }
 
