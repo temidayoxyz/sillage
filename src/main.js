@@ -93,7 +93,7 @@ export function renderFooter() {
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="footer-copy">© 2026 Sillage Parfums · Paris</span>
+      <span class="footer-copy">© 2026 Sillage Parfums, Paris</span>
       <a class="gh-link" href="https://github.com/temidayoxyz/sillage" target="_blank" rel="noopener noreferrer" aria-label="Sillage on GitHub">
         ${GH_ICON} temidayoxyz/sillage
       </a>

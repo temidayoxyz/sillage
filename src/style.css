@@ -11,7 +11,7 @@
   --copper-hover: #A05F2E;
   --rule: #CFC4AE;
   --rule-dark: #38332B;
-  --serif: 'Playfair Display', Georgia, serif;
+  --serif: 'Cormorant Garamond', Georgia, serif;
   --sans: 'Outfit', 'Helvetica Neue', sans-serif;
   --max: 1240px;
   --pad: clamp(1.5rem, 4vw, 3.5rem);
@@ -71,10 +71,9 @@ ul { list-style: none; }
 }
 
 .kicker {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.24em;
-  text-transform: uppercase;
   color: var(--copper);
   margin-bottom: 1rem;
 }
@@ -139,7 +138,6 @@ ul { list-style: none; }
   font-size: 0.76rem;
   font-weight: 500;
   letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: #A69C87;
   transition: color 0.2s var(--ease);
   position: relative;
@@ -269,7 +267,7 @@ ul { list-style: none; }
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: linear-gradient(to top, rgba(14, 13, 11, 0.95) 0%, rgba(14, 13, 11, 0.35) 55%, rgba(14, 13, 11, 0.5) 100%);
+  background: rgba(14,13,11,0.78);
 }
 
 .hero-copy {
@@ -287,9 +285,7 @@ ul { list-style: none; }
 }
 
 .hero-copy h1 em {
-  font-style: italic;
-  color: #D99A5E;
-}
+  font-style: italic; font-family: var(--serif); }
 
 .hero-copy .lede {
   color: #C9BFA9;
@@ -311,9 +307,8 @@ ul { list-style: none; }
   font-size: 0.78rem;
   font-weight: 600;
   letter-spacing: 0.16em;
-  text-transform: uppercase;
   padding: 0.9rem 1.9rem;
-  transition: all 0.2s var(--ease);
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease, opacity 0.2s ease, box-shadow 0.2s ease;
 }
 
 .btn-solid {
@@ -372,7 +367,6 @@ ul { list-style: none; }
   font-size: 0.78rem;
   font-weight: 600;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--copper);
   border-bottom: 2px solid var(--copper);
   padding-bottom: 2px;
@@ -414,7 +408,7 @@ ul { list-style: none; }
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 0.5s var(--ease);
+  transition: transform 300ms var(--ease);
 }
 
 .scent-card:hover .scent-img img { transform: scale(1.04); }
@@ -425,7 +419,7 @@ ul { list-style: none; }
   left: 0.9rem;
   background: rgba(14, 13, 11, 0.85);
   color: #D99A5E;
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.12em;
   padding: 0.35rem 0.7rem;
@@ -434,10 +428,9 @@ ul { list-style: none; }
 .scent-body { padding: 1.4rem; }
 
 .scent-type {
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.16em;
-  text-transform: uppercase;
   color: var(--copper);
   margin-bottom: 0.3rem;
 }
@@ -543,7 +536,7 @@ ul { list-style: none; }
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: linear-gradient(to right, rgba(14, 13, 11, 0.94) 0%, rgba(14, 13, 11, 0.55) 60%, rgba(14, 13, 11, 0.3) 100%);
+  background: rgba(14,13,11,0.78);
 }
 
 .band-copy {
@@ -623,7 +616,6 @@ ul { list-style: none; }
   font-size: 0.76rem;
   font-weight: 600;
   letter-spacing: 0.16em;
-  text-transform: uppercase;
   color: var(--ink-mute);
 }
 
@@ -716,10 +708,9 @@ ul { list-style: none; }
 }
 
 .footer-col h4 {
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.16em;
-  text-transform: uppercase;
   color: #8B8169;
   margin-bottom: 1.1rem;
 }
@@ -777,7 +768,7 @@ ul { list-style: none; }
 .rv {
   opacity: 0;
   transform: translateY(16px);
-  transition: opacity 0.6s var(--ease), transform 0.6s var(--ease);
+  transition: opacity 300ms var(--ease), transform 300ms var(--ease);
 }
 
 .rv.in { opacity: 1; transform: none; }
@@ -790,7 +781,6 @@ ul { list-style: none; }
 
 .page-hero {
   padding: calc(68px + clamp(3rem, 6vw, 5rem)) 0 clamp(2rem, 4vw, 3rem);
-  border-bottom: 1px solid var(--rule-dark);
 }
 
 .page-hero h1 {
@@ -828,10 +818,9 @@ ul { list-style: none; }
 }
 
 .scent-row .stype {
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.16em;
-  text-transform: uppercase;
   color: var(--copper);
   margin-bottom: 0.3rem;
 }
@@ -923,10 +912,9 @@ ul { list-style: none; }
 }
 
 .contact-info dt {
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: #8B8169;
 }
 
@@ -947,10 +935,9 @@ ul { list-style: none; }
 
 .contact-form label {
   display: block;
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: #8B8169;
   margin-bottom: 0.45rem;
 }
@@ -970,7 +957,7 @@ ul { list-style: none; }
 .contact-form input:focus,
 .contact-form textarea:focus,
 .contact-form select:focus {
-  outline: none;
+  outline: 2px solid var(--accent, currentColor); outline-offset: 2px;
   border-color: var(--copper);
 }
 
